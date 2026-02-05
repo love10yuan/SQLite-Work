@@ -11,8 +11,8 @@ SRCS = $(wildcard src/*.cpp)
 
 # 编译规则：生成可执行文件
 $(TARGET): $(SRCS)
-$(CXX) $(CXXFLAGS) $^ -o $@ $(LIBS)
+	$(CXX) $(CXXFLAGS) $^ -o $@ $(LIBS)
 
 # 清理规则：删除可执行文件
 clean:
-rm -f $(TARGET)
+	rm -f $(TARGET)
