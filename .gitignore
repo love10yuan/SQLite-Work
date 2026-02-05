@@ -1,0 +1,6 @@
+# 可执行文件
+studentdb
+# 目标文件（编译生成）
+*.o
+# 数据库文件（避免Git追踪，本地保留）
+data/student.db
